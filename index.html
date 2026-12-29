@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#1a1030" />
+    <title>Space Monkey</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./assets/index-DyLLiJYh.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D8W7yPsN.css">
+  </head>
+  <body>
+    <div id="stage"></div>
+
+    <div id="hud" class="hidden">
+      <div class="corner tl">
+        <div class="bar hp"><i id="hp"></i><span>Health</span></div>
+        <div class="bar ship"><i id="ship"></i><span id="ship-n"></span></div>
+        <div class="small"><span id="scrap"></span><span id="gun"></span></div>
+      </div>
+      <div class="corner top">
+        <div id="wave"></div>
+        <div id="left" class="small"></div>
+        <button id="skip" class="hidden">Start next wave</button>
+      </div>
+      <div class="corner tr"><span id="score">0</span><button id="pause" aria-label="Pause">II</button></div>
+      <div id="say" role="status"></div>
+      <button id="poo" aria-label="Monkey Poo">Poo <b id="poo-n"></b></button>
+      <div id="stick-l" class="stick"><i></i></div>
+      <div id="stick-r" class="stick"><i></i></div>
+    </div>
+
+    <main id="menu">
+      <h1 id="title">Space Monkey</h1>
+      <p id="text"></p>
+      <div class="buttons"><button id="story">Story mode</button><button id="endless" class="quiet">Endless mode</button></div>
+      <p id="best"></p>
+      <dl id="controls">
+        <dt>Keyboard</dt><dd>WASD to move, mouse to aim and shoot, right click or E for Monkey Poo</dd>
+        <dt>Touch</dt><dd>Left thumb moves, right thumb aims and shoots</dd>
+        <dt>Controller</dt><dd>Left stick moves, right stick aims and shoots, A for Monkey Poo</dd>
+      </dl>
+      <button id="mute" class="link">Sound on</button>
+    </main>
+  </body>
+</html>
